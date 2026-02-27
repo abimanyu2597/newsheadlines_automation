@@ -1,0 +1,6 @@
+.venv/
+artifacts/
+outputs/
+__pycache__/
+*.log
+*.csv
